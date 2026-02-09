@@ -1,0 +1,9 @@
+    ch=neighbours(s)
+    for i in range(len(ch)):
+        if ch[i]==t:
+            path=[s,t]
+            return path
+    for i in range(len(s)):
+        Answer=search(s,t)
+        if Answer!=None:
+            return[s,ch[i],t]
